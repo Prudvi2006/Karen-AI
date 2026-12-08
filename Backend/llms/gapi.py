@@ -18,7 +18,7 @@ def get_response_stream(messages, pdf_path=None, image_path=None):
         contents.append(image_file)
 
     stream = client.models.generate_content_stream(
-        model= genai.GenerativeModel("gemini-3.8-flash)",
+        model="gemini-3.8-flash",
         contents=contents
     )
 
